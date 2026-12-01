@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thời Trang Nam - Minhngxn Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo">Minhngxn<span> Shop</span></a>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..."
+                    onkeypress="handleSearch(event)">
+                <i class="fas fa-search" onclick="searchProducts()" style="cursor: pointer;"></i>
+            </div>
+            <div class="header-icons">
+                <a href="dang-nhap.html" class="icon-box" id="header-user-icon"><i class="far fa-user"></i></a>
+                <a href="gio-hang.html" class="icon-box"><i class="fas fa-shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+            </div>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="san-pham-nam.html" style="color: var(--accent-color); font-weight: bold;">NAM</a></li>
+                <li><a href="san-pham-nu.html">NỮ</a></li>
+                <li><a href="gioi-thieu.html">Giới Thiệu</a></li>
+                <li><a href="lien-he.html">Liên Hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-banner">
+        <h1 id="page-title">Thời Trang Nam</h1>
+        <p>Trang Chủ / <span id="page-breadcrumb">Thời Trang Nam</span></p>
+    </div>
+
+    <div class="product-page-container">
+        <!-- SIDEBAR LỌC -->
+        <aside class="sidebar-filter">
+            <h3>Danh Mục Nam</h3>
+            <ul>
+                <li><a href="san-pham-nam.html">Tất cả Nam</a></li>
+                <li><a href="san-pham-nam.html?category=ao-thun">Áo Thun</a></li>
+                <li><a href="san-pham-nam.html?category=quan-jeans">Quần Jeans</a></li>
+                <li><a href="san-pham-nam.html?category=ao-khoac">Áo Khoác</a></li>
+                <li><a href="san-pham-nam.html?category=tui-xach">Túi Xách</a></li>
+            </ul>
+            <h3>Kích Thước</h3>
+            <div class="size-options"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+        </aside>
+
+        <!-- KHU VỰC HIỂN THỊ SẢN PHẨM -->
+        <main class="product-list-area">
+            <div class="product-grid" id="product-list"></div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 Minhngxn Shop. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

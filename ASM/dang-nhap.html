@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập - Minhngxn Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <!-- Header tối giản cho trang Đăng nhập -->
+    <header class="minimal-header">
+        <a href="index.html" class="logo">Minhngxn<span> Shop</span></a>
+        <a href="index.html" class="back-home"><i class="fas fa-arrow-left"></i> Về trang chủ</a>
+    </header>
+
+    <div class="auth-wrapper">
+        <!-- Cột trái: Hình ảnh thời trang -->
+        <div class="auth-image">
+            <div class="auth-image-overlay">
+                <h2>Welcome Back</h2>
+                <p>Đăng nhập để tiếp tục mua sắm.</p>
+            </div>
+        </div>
+
+        <!-- Cột phải: Form đăng nhập -->
+        <div class="auth-form-side">
+            <div class="auth-box">
+                <h2>ĐĂNG NHẬP</h2>
+                <p>Chào mừng bạn quay lại với Minhngxn Shop</p>
+                
+                <form id="loginForm" onsubmit="return false;">
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" id="loginEmail" class="form-control" placeholder="Nhập email của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mật khẩu *</label>
+                        <input type="password" id="loginPass" class="form-control" placeholder="Nhập mật khẩu" required>
+                    </div>
+                    <div class="form-options" style="margin-bottom: 25px;">
+                        <label style="display: flex; align-items: center; gap: 8px; font-weight: normal;">
+                            <input type="checkbox" style="width: 16px; height: 16px;"> Nhớ mật khẩu
+                        </label>
+                        <a href="#">Quên mật khẩu?</a>
+                    </div>
+                    <button type="button" class="btn-auth" onclick="handleLogin()">ĐĂNG NHẬP</button>
+                </form>
+                
+                <div class="auth-switch">
+                    Chưa có tài khoản? <a href="dang-ky.html">Đăng ký ngay</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

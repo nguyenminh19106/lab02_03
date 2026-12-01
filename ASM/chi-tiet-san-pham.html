@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - Minhngxn Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo">Minhngxn<span> Shop</span></a>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..."
+                    onkeypress="handleSearch(event)">
+                <i class="fas fa-search" onclick="searchProducts()" style="cursor: pointer;"></i>
+            </div>
+            <div class="header-icons">
+                <a href="dang-nhap.html" class="icon-box" id="header-user-icon"><i class="far fa-user"></i></a>
+                <a href="gio-hang.html" class="icon-box"><i class="fas fa-shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumbs">
+        <a href="index.html">Trang chủ</a> <i class="fas fa-chevron-right"></i>
+        <a href="san-pham.html">Sản phẩm</a> <i class="fas fa-chevron-right"></i>
+        <!-- ID này để JS thay đổi tên trên breadcrumb -->
+        <span id="breadcrumb-name">Đang tải...</span>
+    </div>
+
+    <div class="product-detail-container">
+        <div class="product-gallery">
+            <div class="main-image">
+                <!-- ID này để JS thay đổi ảnh chính -->
+                <img src="" id="main-img">
+            </div>
+            <div class="thumbnail-list">
+                <!-- Tạm thời để 3 ảnh giống nhau, JS sẽ thay đổi ảnh chính khi bấm vào -->
+                <img src="" onclick="changeImage(this)" class="thumb-img">
+            </div>
+        </div>
+
+        <div class="product-details">
+            <!-- ID này để JS thay đổi tên sản phẩm -->
+            <h1 class="pdp-title" id="pdp-title">Đang tải...</h1>
+
+            <div class="pdp-reviews">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="far fa-star"></i>
+                <span>(15 đánh giá)</span>
+            </div>
+
+            <!-- ID này để JS thay đổi giá -->
+            <p class="pdp-price" id="pdp-price">0đ</p>
+            <p class="pdp-desc">Chất liệu cao cấp, thoáng mát. Thiết kế đơn giản, dễ phối đồ.</p>
+
+            <div class="pdp-options">
+                <h4>Kích thước:</h4>
+                <!-- Thay thế khối size-selector cũ bằng khối này -->
+                <div class="size-selector">
+                    <button class="size-btn" onclick="selectSize(this)">S</button>
+                    <button class="size-btn active" onclick="selectSize(this)">M</button>
+                    <button class="size-btn" onclick="selectSize(this)">L</button>
+                    <button class="size-btn" onclick="selectSize(this)">XL</button>
+                </div>
+            </div>
+
+            <div class="pdp-actions">
+                <div class="quantity-box">
+                    <button onclick="decreaseQty()">-</button>
+                    <input type="number" value="1" min="1" id="qty">
+                    <button onclick="increaseQty()">+</button>
+                </div>
+                <!-- ID này để JS gắn sự kiện thêm vào giỏ hàng với đúng ID sản phẩm -->
+                <button class="btn-add-cart-pdp" onclick="addToCartFromDetail()">THÊM VÀO GIỎ HÀNG</button>
+            </div>
+
+            <div class="pdp-policies">
+                <p><i class="fas fa-check-circle"></i> Miễn phí vận chuyển đơn từ 500k</p>
+                <p><i class="fas fa-undo"></i> Đổi trả trong vòng 30 ngày</p>
+                <p><i class="fas fa-shield-alt"></i> Bảo hành chính hãng</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 Minhngxn Shop. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

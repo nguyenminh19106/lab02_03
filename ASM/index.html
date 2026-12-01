@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhngxn Shop - Trang Chủ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="top-bar-left"><span><i class="fas fa-truck"></i> Miễn phí vận chuyển cho đơn hàng từ 500.000đ</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="#">Hệ thống cửa hàng</a>
+            <span id="top-bar-auth"><a href="dang-nhap.html">Đăng nhập / Đăng ký</a></span>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo">Minhngxn<span> Shop</span></a>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..."
+                    onkeypress="handleSearch(event)">
+                <i class="fas fa-search" onclick="searchProducts()" style="cursor: pointer;"></i>
+            </div>
+            <div class="header-icons">
+                <a href="dang-nhap.html" class="icon-box" id="header-user-icon"><i class="far fa-user"></i></a>
+                <a href="gio-hang.html" class="icon-box"><i class="fas fa-shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li>
+
+                <!-- MEGA MENU NAM (ĐÃ SỬA LINK) -->
+                <li class="has-mega-menu">
+                    <a href="san-pham-nam.html">NAM <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-inner">
+                            <div class="mega-col">
+                                <h4>Quần Áo Nam</h4>
+                                <ul>
+                                    <li><a href="san-pham-nam.html?category=ao-thun">Áo Thun</a></li>
+                                    <li><a href="san-pham-nam.html?category=ao-so-mi">Áo Sơ Mi</a></li>
+                                    <li><a href="san-pham-nam.html?category=quan-jeans">Quần Jeans</a></li>
+                                    <li><a href="san-pham-nam.html?category=quan-short">Quần Short</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <h4>Phụ Kiện</h4>
+                                <ul>
+                                    <li><a href="san-pham-nam.html?category=giay-dep">Giày Dép</a></li>
+                                    <li><a href="san-pham-nam.html?category=tui-xach">Túi Xách</a></li>
+                                    <li><a href="san-pham-nam.html?category=mu-non">Mũ & Nón</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col-img">
+                                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                    alt="BST Nam">
+                                <p>Bộ Sưu Tập Mới</p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- MEGA MENU NỮ (ĐÃ SỬA LINK) -->
+                <li class="has-mega-menu">
+                    <a href="san-pham-nu.html">NỮ <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-inner">
+                            <div class="mega-col">
+                                <h4>Quần Áo Nữ</h4>
+                                <ul>
+                                    <li><a href="san-pham-nu.html?category=vay-dam">Váy Đầm</a></li>
+                                    <li><a href="san-pham-nu.html?category=ao-kieu">Áo Kiểu</a></li>
+                                    <li><a href="san-pham-nu.html?category=quan-jeans">Quần Jeans</a></li>
+                                    <li><a href="san-pham-nu.html?category=ao-thun">Áo Thun Nữ</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <h4>Phụ Kiện Nữ</h4>
+                                <ul>
+                                    <li><a href="san-pham-nu.html?category=tui-xach">Túi Xách</a></li>
+                                    <li><a href="san-pham-nu.html?category=trang-suc">Trang Sức</a></li>
+                                    <li><a href="san-pham-nu.html?category=kinh-mat">Kính Mát</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col-img">
+                                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                    alt="BST Nữ">
+                                <p>Lookbook Nữ</p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li><a href="gioi-thieu.html">GIỚI THIỆU</a></li>
+                <li><a href="lien-he.html">LIÊN HỆ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-split">
+        <div class="hero-content">
+            <h1>NEW<br>COLLECTION</h1>
+            <p>Khám phá phong cách thời thượng mùa Đông 2026.</p>
+            <!-- Sửa nút này trỏ về trang Nam (hoặc bạn có thể tạo 1 trang bộ sưu tập riêng) -->
+            <a href="san-pham-nam.html" class="btn-primary">MUA SẮM NGAY</a>
+        </div>
+        <div class="hero-image"><img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                alt="Banner"></div>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+        <div class="product-grid">
+            <!-- Tĩnh 4 sản phẩm nổi bật ở trang chủ -->
+            <div class="product-card">
+                <a href="chi-tiet-san-pham.html?id=101"><img
+                        src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        class="product-img"></a>
+                <div class="product-info">
+                    <h3 class="product-title"><a href="chi-tiet-san-pham.html?id=101">Áo Thun Basic Trắng</a></h3>
+                    <p class="product-price">250.000đ</p>
+                    <button class="btn-add-cart"
+                        onclick="addToCart(101, 'Áo Thun Basic Trắng', 250000, 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80')">Thêm
+                        Vào Giỏ</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <a href="chi-tiet-san-pham.html?id=201"><img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQETAK1aLBQrbESBpVLfy-26CpFnxKfNWNmTIEeQ2HBPg&s=10"
+                        class="product-img"></a>
+                <div class="product-info">
+                    <h3 class="product-title"><a href="chi-tiet-san-pham.html?id=201">Quần Jeans Ống Suông</a></h3>
+                    <p class="product-price">450.000đ</p>
+                    <button class="btn-add-cart"
+                        onclick="addToCart(201, 'Quần Jeans Ống Suông', 450000, 'https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80')">Thêm
+                        Vào Giỏ</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <a href="chi-tiet-san-pham.html?id=401"><img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROrgjTw1V53NbHrOB1-1kvCz15YGLEcM5lbOXu-uclDA&s=10"
+                        class="product-img"></a>
+                <div class="product-info">
+                    <h3 class="product-title"><a href="chi-tiet-san-pham.html?id=401">Áo Khoác Bomber</a></h3>
+                    <p class="product-price">550.000đ</p>
+                    <button class="btn-add-cart"
+                        onclick="addToCart(401, 'Áo Khoác Bomber', 550000, 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80')">Thêm
+                        Vào Giỏ</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <a href="chi-tiet-san-pham.html?id=501"><img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfV_xp4ltBicX0Y2A5RhrWRyHFeMXQLnXTaJsx3jQ4sw&s=10"
+                        class="product-img"></a>
+                <div class="product-info">
+                    <h3 class="product-title"><a href="chi-tiet-san-pham.html?id=501">Túi Xách Da Cao Cấp</a></h3>
+                    <p class="product-price">800.000đ</p>
+                    <button class="btn-add-cart"
+                        onclick="addToCart(501, 'Túi Xách Da Cao Cấp', 800000, 'https://images.unsplash.com/photo-1584916201218-f4242ceb4809?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80')">Thêm
+                        Vào Giỏ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 Minhngxn Shop. All rights reserved.</div>
+    </footer>
+
+    <div class="floating-icons">
+        <div class="float-btn btn-top" id="backToTop" onclick="scrollToTop()"><i class="fas fa-chevron-up"></i></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

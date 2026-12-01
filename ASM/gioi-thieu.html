@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu - Minhngxn Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo">Minhngxn<span> Shop</span></a>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..."
+                    onkeypress="handleSearch(event)">
+                <i class="fas fa-search" onclick="searchProducts()" style="cursor: pointer;"></i>
+            </div>
+            <div class="header-icons">
+                <a href="dang-nhap.html" class="icon-box" id="header-user-icon"><i class="far fa-user"></i></a>
+                <a href="gio-hang.html" class="icon-box"><i class="fas fa-shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumbs"><a href="index.html">Trang chủ</a> <i class="fas fa-chevron-right"></i> <span>Giới
+            thiệu</span></div>
+
+    <div class="section-container">
+        <h2 class="section-title">Câu Chuyện Của Minhngxn Shop</h2>
+        <div class="about-layout">
+            <div class="about-text">
+                <h3>Thời Trang Hiện Đại Cho Mọi Người</h3>
+                <p>Được thành lập từ năm 2026, <strong>Minhngxn Shop</strong> tự hào là điểm đến hàng đầu cho những tín
+                    đồ thời trang yêu thích sự tối giản nhưng không kém phần tinh tế.</p>
+                <p>Chúng tôi tin rằng, quần áo không chỉ để mặc, mà còn là cách để bạn thể hiện cá tính và phong cách
+                    sống của riêng mình. Với các bộ sưu tập được cập nhật liên tục, chất liệu cao cấp và form dáng
+                    chuẩn, chúng tôi cam kết mang đến cho bạn những trải nghiệm mua sắm tuyệt vời nhất.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h4>1</h4>
+                        <p>Cửa hàng toàn quốc</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>1</h4>
+                        <p>Khách hàng tin dùng</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>100%</h4>
+                        <p>Chất liệu tự nhiên</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Về chúng tôi">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 Minhngxn Shop.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

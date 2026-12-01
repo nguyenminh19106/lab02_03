@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ Hàng - Minhngxn Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo">Minhngxn<span> Shop</span></a>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..."
+                    onkeypress="handleSearch(event)">
+                <i class="fas fa-search" onclick="searchProducts()" style="cursor: pointer;"></i>
+            </div>
+            <div class="header-icons">
+                <a href="dang-nhap.html" class="icon-box" id="header-user-icon"><i class="far fa-user"></i></a>
+                <a href="gio-hang.html" class="icon-box"><i class="fas fa-shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumbs"><a href="index.html">Trang chủ</a> <i class="fas fa-chevron-right"></i> <span>Giỏ
+            hàng</span></div>
+
+    <div class="cart-container section-container">
+        <h2 class="section-title">Giỏ Hàng Của Bạn</h2>
+        <div class="cart-layout">
+            <div class="cart-items">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Giá</th>
+                            <th>Số lượng</th>
+                            <th>Tổng</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <!-- Bảng trống, JS sẽ tự động điền sản phẩm vào đây -->
+                    <tbody id="cart-body"></tbody>
+                </table>
+                <a href="san-pham.html" class="btn-continue">Tiếp tục mua sắm</a>
+            </div>
+            <div class="cart-summary">
+                <h3>TÓM TẮT ĐƠN HÀNG</h3>
+                <div class="summary-row"><span>Tạm tính:</span><span id="cart-subtotal">0đ</span></div>
+                <div class="summary-row"><span>Phí vận chuyển:</span><span>Miễn phí</span></div>
+                <hr>
+                <div class="summary-row total"><span>Tổng cộng:</span><span id="cart-total">0đ</span></div>
+                <button class="btn-checkout" onclick="alert('Chuyển sang trang Thanh toán!')">TIẾN HÀNH THANH
+                    TOÁN</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 Minhngxn Shop.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký - Minhngxn Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <!-- Header tối giản cho trang Đăng ký -->
+    <header class="minimal-header">
+        <a href="index.html" class="logo">Minhngxn<span> Shop</span></a>
+        <a href="index.html" class="back-home"><i class="fas fa-arrow-left"></i> Về trang chủ</a>
+    </header>
+
+    <div class="auth-wrapper">
+        <!-- Cột trái: Hình ảnh thời trang -->
+        <div class="auth-image">
+            <div class="auth-image-overlay">
+                <h2>Minhngxn Collection</h2>
+                <p>Khẳng định phong cách của bạn.</p>
+            </div>
+        </div>
+
+        <!-- Cột phải: Form đăng ký -->
+        <div class="auth-form-side">
+            <div class="auth-box">
+                <h2>ĐĂNG KÝ TÀI KHOẢN</h2>
+                <p>Trở thành thành viên để nhận nhiều ưu đãi</p>
+                
+                <form id="registerForm" onsubmit="return false;">
+                    <div class="form-group">
+                        <label>Họ và Tên *</label>
+                        <input type="text" id="regName" class="form-control" placeholder="Nhập họ tên của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" id="regEmail" class="form-control" placeholder="Nhập email (VD: abc@gmail.com)" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mật khẩu *</label>
+                        <input type="password" id="regPass" class="form-control" placeholder="Tạo mật khẩu" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Xác nhận mật khẩu *</label>
+                        <input type="password" id="regPassConfirm" class="form-control" placeholder="Nhập lại mật khẩu" required>
+                    </div>
+                    <div class="form-options" style="margin-bottom: 20px;">
+                        <label style="display: flex; align-items: center; gap: 8px; font-weight: normal;">
+                            <input type="checkbox" id="regTerms" required style="width: 16px; height: 16px;"> 
+                            Tôi đồng ý với các điều khoản
+                        </label>
+                    </div>
+                    <button type="button" class="btn-auth" onclick="handleRegister()">ĐĂNG KÝ NGAY</button>
+                </form>
+                
+                <div class="auth-switch">
+                    Đã có tài khoản? <a href="dang-nhap.html">Đăng nhập</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
